@@ -90,7 +90,6 @@ _test shadow schedule new line_{: .shadow}
 - 17:00-18:00 Writing exercise & mentored working session (All faculty) #RP
 - 18:00-18:30 **Dinner**
 	* _Evening: Upload research plan to [06_researchPlan](https://drive.google.com/drive/folders/1LmNHIB-wkaxuMEHTO1GGX6InLO9a7pEp?usp=drive_link) before 11:00 tomorrow._
-- 20:00-21:00 Social Activity (Game Night)
 
 ### Friday
 - 08:30-08:40 Thursday recap ([Upendo]({{site.subdomainurl}}/team/maseka/)) - [recap folder](https://drive.google.com/drive/folders/1YnSBq3WSecNDq-v4Bgf_MAYGGzgMDteW?usp=drive_link)
