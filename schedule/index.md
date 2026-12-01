@@ -82,7 +82,8 @@ _test shadow schedule new line_{: .shadow}
 	      - [list]()
 - 10:30-11:00 **Coffee**
 - 11:00-12:30 Models and data: introduction to model fitting  ([Carl]({{site.subdomainurl}}/team/pearson/)) - [Shared folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link)
-- 12:30-14:00 **Lunch**
+- 12:30-12:40 **Group Photo** Meet in the hotel lobby!
+- 12:40-14:00 **Lunch**
 - 14:00-15:30 Model fitting tutorial: hivTutorial() ([Reshma]({{site.subdomainurl}}/team/kassanjee/)) - [Tutorial notes](../Materials/hivTutorial)
 	* (Tutorial wrapup by [Reshma]({{site.subdomainurl}}/team/kassanjee/))
 - 15:30-16:00 **Tea**
@@ -99,7 +100,6 @@ _test shadow schedule new line_{: .shadow}
 - 10:50-11:50  Model-based inference and the bigger picture ([Claire]({{site.subdomainurl}}/team/smith/)) - [Shared folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link)
 - 11:50-13:00 Writing exercise - revise based on feedback and plan for moving forward (including identified resources and potential collaborators) #RP
 - 13:00-13:50 **Lunch**
-- 13:50-14:00 **Group Photo**
 - 14:00-18:00 -  Group hike (_meet at the hotel front door_)
 - 18:00-18:30 **Dinner**
 	* _Evening: Upload final research plan to [06_researchPlan](https://drive.google.com/drive/folders/1LmNHIB-wkaxuMEHTO1GGX6InLO9a7pEp?usp=drive_link) and final slide to [07_finalSlide](https://drive.google.com/drive/folders/1nsMX4WIlU7YGafwgR_7iJvQRfjtqAnrS?usp=drive_link) before 08:00 tomorrow._
