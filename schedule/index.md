@@ -44,7 +44,7 @@ _test shadow schedule new line_{: .shadow}
 ### Tuesday
 - 08:30-08:45 Monday recap ([Carl]({{site.subdomainurl}}/team/pearson/)) - [recap folder](https://drive.google.com/drive/folders/1YnSBq3WSecNDq-v4Bgf_MAYGGzgMDteW?usp=drive_link)
 - 08:45-10:15 The SIR model family - conceptual framework and introduction to difference and differential equations ([Thumbi]({{site.subdomainurl}}/team/mwangi/)) - [Shared folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link), [Exercise](../Materials/SIRmodelFamily)
-	* Excel spreadsheet in [Code folder]()
+	* Excel spreadsheet in [Code folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link)
 - 10:15-10:45 **Coffee**
 - 10:45-11:30 Small group session: research questions for modeling projects (All faculty) #RP - [Shared folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link)
 - 11:30-12:30 Dynamical Fever - computer exercise and discussion ([Claire]({{site.subdomainurl}}/team/smith/)) - [Shared folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link)
