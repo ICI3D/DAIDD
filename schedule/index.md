@@ -82,7 +82,7 @@ _test shadow schedule new line_{: .shadow}
 	      - [list]()
 - 10:30-11:00 **Coffee**
 - 11:00-12:30 Models and data: introduction to model fitting  ([Carl]({{site.subdomainurl}}/team/pearson/)) - [Shared folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link)
-- 12:30-12:40 **Group Photo** Meet in the hotel lobby!
+- 12:30-12:40 **Group Photo** (_Meet in the hotel lobby!_)
 - 12:40-14:00 **Lunch**
 - 14:00-15:30 Model fitting tutorial: hivTutorial() ([Reshma]({{site.subdomainurl}}/team/kassanjee/)) - [Tutorial notes](../Materials/hivTutorial)
 	* (Tutorial wrapup by [Reshma]({{site.subdomainurl}}/team/kassanjee/))
