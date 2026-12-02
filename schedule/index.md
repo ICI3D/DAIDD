@@ -72,7 +72,7 @@ _test shadow schedule new line_{: .shadow}
 - 16:30-18:00 Writing exercise - description of proposed model and assumptions [Thumbi]({{site.subdomainurl}}/mwangi/) #RP
 - 18:10-19:00 Mid-session feedback ([Faikah]({{site.subdomainurl}}/team/bruce/))
 - 19:00 **Dinner**
-	* _Evening: Upload updated model diagram to [04_modelDiagram](https://drive.google.com/drive/folders/1FrPthVKyzpa0CQFFHB1GUrRdyLce3J9x?usp=drive_link) and model description to [05_modelDescription](https://drive.google.com/drive/folders/18JwUWQr_kPlBpd4Bxu2c-8UP0LoPmcWp?usp=drive_link) before 16:00 tomorrow._
+	* _Evening: Upload updated model diagram to [04_modelDiagram](https://drive.google.com/drive/folders/17qEP8GG10l3eWqJ_21mzr0VEY2OAVQWB?usp=drive_link) and model description to [05_modelDescription](https://drive.google.com/drive/folders/18JwUWQr_kPlBpd4Bxu2c-8UP0LoPmcWp?usp=drive_link) before 16:00 tomorrow._
  
 ### Thursday
 - 08:30-08:50 Regroup after feedback ([Thumbi]({{site.subdomainurl}}/team/mwangi/))
