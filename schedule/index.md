@@ -75,10 +75,11 @@ _test shadow schedule new line_{: .shadow}
 	* _Evening: Upload updated model diagram to [04_modelDiagram](https://drive.google.com/drive/folders/17qEP8GG10l3eWqJ_21mzr0VEY2OAVQWB?usp=drive_link) and model description to [05_modelDescription](https://drive.google.com/drive/folders/18JwUWQr_kPlBpd4Bxu2c-8UP0LoPmcWp?usp=drive_link) before 16:00 tomorrow._
  
 ### Thursday
-- 08:30-08:50 Regroup after feedback ([Thumbi]({{site.subdomainurl}}/team/mwangi/))
-	- Health Economics ([Lander]({{site.subdomainurl}}/team/willem/))
-- 08:50-09:00 Wednesday recap ([Njoki]({{site.subdomainurl}}/team/kimani/)) - [recap folder](https://drive.google.com/drive/folders/1YnSBq3WSecNDq-v4Bgf_MAYGGzgMDteW?usp=drive_link)
-- 09:30-10:30 Recap sessions: Stochastic simulation models ([Reshma]({{site.subdomainurl}}/team/kassanjee/)); Model Taxonomy ([Carl]({{site.subdomainurl}}/team/pearson/))
+- 08:30-08:40 Regroup after feedback ([Thumbi]({{site.subdomainurl}}/team/mwangi/))
+- 08:40-08:50 Wednesday recap ([Njoki]({{site.subdomainurl}}/team/kimani/)) - [recap folder](https://drive.google.com/drive/folders/1YnSBq3WSecNDq-v4Bgf_MAYGGzgMDteW?usp=drive_link)
+- 08:50-09:00 Recap session: Health Economics ([Lander]({{site.subdomainurl}}/team/willem/))
+- 09:00-09:20 Recap session: Stochastic simulation models ([Reshma]({{site.subdomainurl}}/team/kassanjee/))
+- 09:20-09:30 Recap session: Model Taxonomy ([Carl]({{site.subdomainurl}}/team/pearson/))
 - 09:30-10:30 Use of models in public health decision-making ([Thumbi]({{site.subdomainurl}}/team/mwangi/)) - [Shared folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link)
 	* Related papers:
 	      - [list]()
