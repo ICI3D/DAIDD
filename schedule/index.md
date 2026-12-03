@@ -76,8 +76,10 @@ _test shadow schedule new line_{: .shadow}
  
 ### Thursday
 - 08:30-08:50 Regroup after feedback ([Thumbi]({{site.subdomainurl}}/team/mwangi/))
+	- Health Economics ([Lander]({{site.subdomainurl}}/team/willem/))
 - 08:50-09:00 Wednesday recap ([Njoki]({{site.subdomainurl}}/team/kimani/)) - [recap folder](https://drive.google.com/drive/folders/1YnSBq3WSecNDq-v4Bgf_MAYGGzgMDteW?usp=drive_link)
-- 09:00-10:30 Use of models in public health decision-making ([Thumbi]({{site.subdomainurl}}/team/mwangi/)) - [Shared folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link)
+- 09:30-10:30 Recap sessions: Stochastic simulation models ([Reshma]({{site.subdomainurl}}/team/kassanjee/)); Model Taxonomy ([Carl]({{site.subdomainurl}}/team/pearson/))
+- 09:30-10:30 Use of models in public health decision-making ([Thumbi]({{site.subdomainurl}}/team/mwangi/)) - [Shared folder](https://drive.google.com/drive/folders/18JSV88F-HMlBS93hGQo1U0BdNDxwBWAu?usp=drive_link)
 	* Related papers:
 	      - [list]()
 - 10:30-11:00 **Coffee**
