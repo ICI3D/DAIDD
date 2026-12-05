@@ -115,4 +115,4 @@ _test shadow schedule new line_{: .shadow}
 - 10:15-11:15 Discussion of research plans/proposals (Moderator: [Claire]({{site.subdomainurl}}/team/smith/)) #RP
 - 11:15-11:30 **Short break**
 - 11:30-12:40 Final feedback session ([Faikah]({{site.subdomainurl}}/team/bruce/))
-- 12:40-13:00 Closing session ([Cari]({{site.subdomainurl}}/team/vanschalkwyk/))
+- 12:40-13:00 Closing session ([Thumbi]({{site.subdomainurl}}/team/mwangi/))
